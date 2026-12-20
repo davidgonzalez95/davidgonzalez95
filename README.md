@@ -13,13 +13,13 @@
 
 ## **About Me**
 
-I am a passionate **Data Engineer** with over **3 years of experience** turning raw data into meaningful insights. I work with modern tools like **Azure Data Factory, Databricks, Azure Synapse Analytics, Delta Lake,** and the **Data Lakehouse** to build efficient data pipelines and solutions in the cloud. I’m also a **Databricks Certified Spark Developer** and a **Microsoft Certified Azure Data Engineer.** I love learning and continuously improving my skills to stay up-to-date with the latest in the field.
+I am a passionate **Data Engineer** with over **3 years of experience** turning raw data into meaningful insights. I work with modern tools like **Azure Data Factory, Databricks, Azure Synapse Analytics, Delta Lake, Microsoft SQL Server** and the **Data Lakehouse** to build efficient data pipelines and solutions in the cloud, on both **Azure** and **AWS**. I hold the **Azure Data Engineer Associate**, **Databricks Data Engineer Associate** and **AWS Data Engineer Associate** certifications. I love learning and continuously improving my skills to stay up-to-date with the latest in the field.
 
 ---
 
 ## **Projects**
 
-- [**Azure | End-to-End-Data-Engineering | CarDealership**](https://github.com/davidgonzalez95/Azure_Project_04_End-to-End-Data-Engineering_CarDealership):
+- [**Azure | End-to-End Data Engineering | Car Dealership**](https://github.com/davidgonzalez95/Azure_Project_04_End-to-End-Data-Engineering_CarDealership): This project builds an end-to-end Azure Data Engineering solution for car dealership sales data, using **Azure SQL Server** as the source, **Azure Data Factory** for ingestion, **Databricks** for transformation and **Power BI** for reporting.
 
   **Tools Used: Azure SQL Server | Azure Data Factory | Databricks | Power BI**
 
@@ -41,9 +41,9 @@ I am a passionate **Data Engineer** with over **3 years of experience** turning 
 
 | **Specialization**            | Description                                         | **Badge**                              |
 | ------------------------------| ----------------------------------------------------| ---------------------------------------|
-| **Cloud Platforms**           | Azure (Data Factory, Databricks, Synapse Analytics) | <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40" style="border: none;"/> |
+| **Cloud Platforms**           | Azure (Data Factory, Databricks, Synapse Analytics), AWS | <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40" style="border: none;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40" style="border: none;"/> |
 | **Programming Languages**     | Python, Spark, Databricks                           | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40" style="border: none;"/> <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Apache_Spark_logo.svg" alt="spark" width="40" height="40" style="border: none;"/> <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Databricks_Logo.png" alt="databricks" width="65" height="40" style="border: none;"/>|
-| **Databases**                 | SQL, MySQL, PostgreSQL                               | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" style="border: none;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" style="border: none;"/> |
+| **Databases**                 | SQL, Microsoft SQL Server, MySQL, PostgreSQL         | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="sqlserver" width="40" height="40" style="border: none;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" style="border: none;"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40" style="border: none;"/> |
 | **Data Tools**                | Pandas, Scikit-learn, TensorFlow, Power BI          | <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40" style="border: none;"/> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40" style="border: none;"/> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40" style="border: none;"/> <img src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-icon.svg" alt="powerbi" width="40" height="40" style="border: none;"/> |
 | **Other**                     | ETL Processes, Data Modeling, Data Warehousing      |                                        |
 
@@ -51,8 +51,8 @@ I am a passionate **Data Engineer** with over **3 years of experience** turning 
 
 ## **Certifications**
 
-- **AWS Data Engineer Associate** | DEA-C01 | February 2025
-- **Databricks Data Engineer Associate** | February 2025
+- **AWS Data Engineer Associate** | DEA-C01 | February 2027
+- **Databricks Data Engineer Associate** | December 2026
 - **Azure Data Engineer Associate** | DP-203 | January 2025
 - **Machine Learning with Python** | IBM | April 2024
 - **Data Science Professional Certificate** | IBM | February 2023
@@ -64,7 +64,7 @@ I am a passionate **Data Engineer** with over **3 years of experience** turning 
 ## **What I'm Learning**
 
 - **Advanced Azure Services**: Delving deeper into Azure's comprehensive suite of data services.
-- **Improved AWS knowledge**: Doing the Amazon Web Service Certificate.
+- **AWS Data Services**: Building on my AWS Data Engineer Associate certification with hands-on AWS data pipelines.
 - **Big Data**: Exploring Hadoop, Spark, and other big data technologies.
 - **Machine Learning**: Integrating AI and machine learning into data pipelines.
 
@@ -81,4 +81,4 @@ I am a passionate **Data Engineer** with over **3 years of experience** turning 
 ## **Get in Touch**
 
 - **LinkedIn**: https://www.linkedin.com/in/davidgh95/
-- **Email**: david.gonzlez.95@gmail.com
+- **Email**: david.gonzalez.95@gmail.com

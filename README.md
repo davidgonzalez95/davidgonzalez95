@@ -13,7 +13,7 @@
 
 ## **About Me**
 
-I am a passionate **Data Engineer** with over **3 years of experience** turning raw data into meaningful insights. I work with modern tools like **Azure Data Factory, Databricks, Azure Synapse Analytics, Delta Lake, Microsoft SQL Server** and the **Data Lakehouse** to build efficient data pipelines and solutions in the cloud, on both **Azure** and **AWS**. I hold the **Azure Data Engineer Associate**, **Databricks Data Engineer Associate** and **AWS Data Engineer Associate** certifications. I love learning and continuously improving my skills to stay up-to-date with the latest in the field.
+I am a passionate **Data Engineer** with over **4 years of experience** turning raw data into meaningful insights. I work with modern tools like **Azure Data Factory, Databricks, Azure Synapse Analytics, Delta Lake, Microsoft SQL Server** and the **Data Lakehouse** to build efficient data pipelines and solutions in the cloud, on both **Azure** and **AWS**. I hold the **Azure Data Engineer Associate**, **Databricks Data Engineer Associate** and **AWS Data Engineer Associate** certifications. I love learning and continuously improving my skills to stay up-to-date with the latest in the field.
 
 ---
 
